@@ -1,6 +1,6 @@
 // Clavis offline helper: keeps a copy of the app so it opens without a connection.
 // Network first (so updates arrive), cached copy when offline.
-const CACHE = 'clavis-v1';
+const CACHE = 'clavis-v2';
 
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
